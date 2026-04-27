@@ -1,0 +1,15 @@
+[theme]
+# 核心主色调：湖人金/活力黄 (用于按钮、高亮)
+primaryColor = "#040301"
+
+# 整体背景色：纯净白，保证阅读清晰度
+backgroundColor = "#FFFFFF"
+
+# 次要背景色：极浅的蓝色 (用于输入框底色等周边元素)
+secondaryBackgroundColor = "#F0F8FF"
+
+# 全局文字颜色：深邃的海军蓝 (代替死板的纯黑)
+textColor = "#1E3A8A"
+
+# 字体样式
+font = "sans serif"

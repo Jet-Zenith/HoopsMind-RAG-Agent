@@ -1,0 +1,16 @@
+# 1. 虚拟环境与缓存 (绝对不能传)
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# 2. 敏感环境变量 (防止 API Key 泄漏)
+.env
+
+# 3. 向量数据库缓存 (体积大，且代码运行时会自动重新生成)
+chroma_db/
+*.sqlite3
+
+# 4. 操作系统产生的垃圾文件
+.DS_Store
+Thumbs.db
